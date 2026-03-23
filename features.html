@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>功能演示 - KimiAgent+</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">K</div>
+                <span>KimiAgent+</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="features.html" class="active">功能演示</a>
+                <a href="about.html">关于我们</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-ghost">登录</button>
+                <button class="btn btn-primary">免费试用</button>
+            </div>
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>功能演示</h1>
+            <p>探索 KimiAgent+ 的强大功能，体验AI带来的工作效率革命</p>
+        </div>
+    </section>
+
+    <!-- 文档分析功能 -->
+    <section class="feature-demo-section" id="document">
+        <div class="container">
+            <div class="demo-header">
+                <div class="demo-icon document">📄</div>
+                <div class="demo-title">
+                    <h2>文档处理Agent</h2>
+                    <p>智能解析各类文档，快速提取关键信息</p>
+                </div>
+            </div>
+            
+            <div class="demo-content">
+                <div class="demo-showcase">
+                    <div class="demo-input-area">
+                        <div class="demo-tabs">
+                            <button class="demo-tab active">文档解析</button>
+                            <button class="demo-tab">内容提取</button>
+                            <button class="demo-tab">格式转换</button>
+                        </div>
+                        <div class="demo-preview">
+                            <div class="preview-header">
+                                <span class="file-badge pdf">PDF</span>
+                                <span class="file-name">2026年市场分析报告.pdf</span>
+                            </div>
+                            <div class="preview-content">
+                                <div class="preview-text">
+                                    <h4>文档摘要</h4>
+                                    <p>本报告深入分析了2026年人工智能市场的发展趋势...</p>
+                                    <ul>
+                                        <li>市场规模预计达到1500亿美元</li>
+                                        <li>年增长率保持在35%以上</li>
+                                        <li>企业级应用占比超过60%</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-chat">
+                        <div class="chat-message user">
+                            <div class="message-content">
+                                请总结这份报告的核心观点和投资建议
+                            </div>
+                        </div>
+                        <div class="chat-message ai">
+                            <div class="message-content">
+                                <p><strong>核心观点：</strong></p>
+                                <ol>
+                                    <li>AI市场持续高速增长，预计2026年达到1500亿美元规模</li>
+                                    <li>企业级AI应用成为主要增长驱动力</li>
+                                    <li>技术成熟度提升，商业化落地加速</li>
+                                </ol>
+                                <p><strong>投资建议：</strong></p>
+                                <ul>
+                                    <li>重点关注企业级AI解决方案提供商</li>
+                                    <li>布局AI基础设施和工具链领域</li>
+                                    <li>关注垂直行业AI应用创新企业</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-highlights">
+                    <div class="highlight-item">
+                        <span class="highlight-icon">✓</span>
+                        <span>支持PDF、Word、TXT等20+格式</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon">✓</span>
+                        <span>智能提取关键信息和数据</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon">✓</span>
+                        <span>一键生成摘要和思维导图</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据分析功能 -->
+    <section class="feature-demo-section alt-bg" id="data">
+        <div class="container">
+            <div class="demo-header">
+                <div class="demo-icon data">📊</div>
+                <div class="demo-title">
+                    <h2>数据分析Agent</h2>
+                    <p>智能分析数据，自动生成可视化图表</p>
+                </div>
+            </div>
+            
+            <div class="demo-content">
+                <div class="demo-showcase data-demo">
+                    <div class="data-table-preview">
+                        <h4>销售数据表</h4>
+                        <table class="demo-table">
+                            <thead>
+                                <tr>
+                                    <th>月份</th>
+                                    <th>销售额(万)</th>
+                                    <th>增长率</th>
+                                    <th>客户数</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1月</td><td>120</td><td>+5%</td><td>45</td></tr>
+                                <tr><td>2月</td><td>135</td><td>+12%</td><td>52</td></tr>
+                                <tr><td>3月</td><td>158</td><td>+17%</td><td>61</td></tr>
+                                <tr><td>4月</td><td>172</td><td>+9%</td><td>68</td></tr>
+                                <tr><td>5月</td><td>195</td><td>+13%</td><td>75</td></tr>
+                                <tr><td>6月</td><td>210</td><td>+8%</td><td>82</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="data-analysis-result">
+                        <h4>分析结果</h4>
+                        <div class="analysis-cards">
+                            <div class="analysis-card">
+                                <span class="metric-label">总销售额</span>
+                                <span class="metric-value">990万</span>
+                                <span class="metric-trend up">+62.5%</span>
+                            </div>
+                            <div class="analysis-card">
+                                <span class="metric-label">平均增长率</span>
+                                <span class="metric-value">10.7%</span>
+                                <span class="metric-trend up">稳定</span>
+                            </div>
+                            <div class="analysis-card">
+                                <span class="metric-label">客户增长</span>
+                                <span class="metric-value">82%</span>
+                                <span class="metric-trend up">+37人</span>
+                            </div>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-bar" style="height: 40%"><span>1月</span></div>
+                            <div class="chart-bar" style="height: 50%"><span>2月</span></div>
+                            <div class="chart-bar" style="height: 65%"><span>3月</span></div>
+                            <div class="chart-bar" style="height: 72%"><span>4月</span></div>
+                            <div class="chart-bar" style="height: 85%"><span>5月</span></div>
+                            <div class="chart-bar" style="height: 95%"><span>6月</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-chat-inline">
+                    <div class="chat-message user">
+                        <div class="message-content">分析这个表格的数据趋势和关键洞察</div>
+                    </div>
+                    <div class="chat-message ai">
+                        <div class="message-content">
+                            <p><strong>数据趋势分析：</strong></p>
+                            <ul>
+                                <li><strong>持续增长：</strong>销售额从1月的120万增长到6月的210万，增幅达75%</li>
+                                <li><strong>增速稳定：</strong>月均增长率保持在10%左右，业务发展稳健</li>
+                                <li><strong>客户扩展：</strong>客户数量从45增长到82，增幅82%，获客能力强劲</li>
+                            </ul>
+                            <p><strong>关键洞察：</strong></p>
+                            <ol>
+                                <li>3月份增长率最高(17%)，可能存在季节性因素或营销活动推动</li>
+                                <li>客户增长率高于销售额增长率，说明客单价有提升空间</li>
+                                <li>建议关注客户留存率和复购率，持续优化产品价值</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-highlights">
+                    <div class="highlight-item">
+                        <span class="highlight-icon">✓</span>
+                        <span>自动识别数据类型和关系</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon">✓</span>
+                        <span>智能生成图表和可视化</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon">✓</span>
+                        <span>深度数据洞察和预测</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PPT生成功能 -->
+    <section class="feature-demo-section" id="ppt">
+        <div class="container">
+            <div class="demo-header">
+                <div class="demo-icon ppt">📊</div>
+                <div class="demo-title">
+                    <h2>PPT生成Agent</h2>
+                    <p>智能排版设计，一键生成专业演示文稿</p>
+                </div>
+            </div>
+            
+            <div class="demo-content">
+                <div class="ppt-showcase">
+                    <div class="ppt-slide-preview">
+                        <div class="slide-container">
+                            <div class="slide active">
+                                <div class="slide-header">
+                                    <h2>AI市场分析报告</h2>
+                                    <p>2026年度行业洞察与趋势预测</p>
+                                </div>
+                                <div class="slide-body">
+                                    <div class="slide-chart">
+                                        <div class="pie-chart">
+                                            <div class="pie-segment" style="--percent: 60; --color: #4f46e5;"></div>
+                                            <div class="pie-segment" style="--percent: 25; --color: #7c3aed;"></div>
+                                            <div class="pie-segment" style="--percent: 15; --color: #06b6d4;"></div>
+                                        </div>
+                                        <div class="chart-legend">
+                                            <span><i style="background:#4f46e5"></i>企业应用 60%</span>
+                                            <span><i style="background:#7c3aed"></i>消费者应用 25%</span>
+                                            <span><i style="background:#06b6d4"></i>其他 15%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide-nav">
+                            <button class="slide-btn active"></button>
+                            <button class="slide-btn"></button>
+                            <button class="slide-btn"></button>
+                            <button class="slide-btn"></button>
+                        </div>
+                    </div>
+                    <div class="ppt-features">
+                        <div class="ppt-feature">
+                            <span class="ppt-icon">🎨</span>
+                            <h4>智能模板</h4>
+                            <p>根据内容自动匹配最佳模板</p>
+                        </div>
+                        <div class="ppt-feature">
+                            <span class="ppt-icon">📐</span>
+                            <h4>自动排版</h4>
+                            <p>智能布局，专业美观</p>
+                        </div>
+                        <div class="ppt-feature">
+                            <span class="ppt-icon">🖼️</span>
+                            <h4>智能配图</h4>
+                            <p>自动匹配相关图表和图片</p>
+                        </div>
+                        <div class="ppt-feature">
+                            <span class="ppt-icon">⚡</span>
+                            <h4>一键导出</h4>
+                            <p>支持PPT、PDF等多种格式</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-chat-inline">
+                    <div class="chat-message user">
+                        <div class="message-content">基于这份市场分析数据，帮我生成一份10页的PPT大纲</div>
+                    </div>
+                    <div class="chat-message ai">
+                        <div class="message-content">
+                            <p><strong>已为您生成PPT大纲：</strong></p>
+                            <ol>
+                                <li><strong>封面</strong> - AI市场分析报告2026</li>
+                                <li><strong>目录</strong> - 报告概览</li>
+                                <li><strong>市场概况</strong> - 全球AI市场规模与增长</li>
+                                <li><strong>细分市场</strong> - 企业级vs消费者应用</li>
+                                <li><strong>技术趋势</strong> - 大模型与多模态发展</li>
+                                <li><strong>应用场景</strong> - 主要行业应用案例</li>
+                                <li><strong>竞争格局</strong> - 主要厂商分析</li>
+                                <li><strong>投资机会</strong> - 高价值赛道推荐</li>
+                                <li><strong>风险提示</strong> - 潜在挑战与应对</li>
+                                <li><strong>总结展望</strong> - 未来3年预测</li>
+                            </ol>
+                            <p style="margin-top: 12px;"><em>💡 点击"生成PPT"即可获取完整演示文稿</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 深度研究功能 -->
+    <section class="feature-demo-section alt-bg" id="research">
+        <div class="container">
+            <div class="demo-header">
+                <div class="demo-icon research">🔬</div>
+                <div class="demo-title">
+                    <h2>深度研究Agent</h2>
+                    <p>多源信息整合，生成深度研究报告</p>
+                </div>
+            </div>
+            
+            <div class="demo-content">
+                <div class="research-workflow">
+                    <div class="workflow-step">
+                        <div class="step-visual">
+                            <div class="step-circle">1</div>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <h4>信息检索</h4>
+                            <p>自动搜索并收集相关领域的最新资料、论文和报告</p>
+                            <div class="step-tags">
+                                <span class="tag">学术论文</span>
+                                <span class="tag">行业报告</span>
+                                <span class="tag">新闻资讯</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-visual">
+                            <div class="step-circle">2</div>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <h4>多源分析</h4>
+                            <p>交叉验证信息源，提取关键观点和趋势</p>
+                            <div class="step-tags">
+                                <span class="tag">观点整合</span>
+                                <span class="tag">趋势识别</span>
+                                <span class="tag">数据验证</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-visual">
+                            <div class="step-circle">3</div>
+                        </div>
+                        <div class="step-content">
+                            <h4>综合报告</h4>
+                            <p>生成结构化的研究报告，包含摘要、分析、结论和建议</p>
+                            <div class="step-tags">
+                                <span class="tag">执行摘要</span>
+                                <span class="tag">深度分析</span>
+                                <span class="tag">行动建议</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-chat-inline">
+                    <div class="chat-message user">
+                        <div class="message-content">请帮我研究一下新能源汽车电池技术的发展趋势</div>
+                    </div>
+                    <div class="chat-message ai">
+                        <div class="message-content">
+                            <p><strong>🔋 新能源汽车电池技术研究报告</strong></p>
+                            <p><em>基于32篇学术论文、15份行业报告和最近6个月的市场数据</em></p>
+                            
+                            <p style="margin-top: 12px;"><strong>一、技术路线对比</strong></p>
+                            <ul>
+                                <li><strong>磷酸铁锂(LFP)：</strong>成本低、安全性高，适合中低端车型</li>
+                                <li><strong>三元锂(NCM/NCA)：</strong>能量密度高，高端车型首选</li>
+                                <li><strong>固态电池：</strong>下一代技术，预计2027年量产</li>
+                            </ul>
+                            
+                            <p><strong>二、发展趋势</strong></p>
+                            <ol>
+                                <li>能量密度年均提升8-10%，向300Wh/kg迈进</li>
+                                <li>快充技术突破，15分钟充电80%成为标配</li>
+                                <li>电池成本持续下降，预计2026年降至80美元/kWh</li>
+                            </ol>
+                            
+                            <p><strong>三、投资建议</strong></p>
+                            <p>关注固态电池技术领先企业和电池回收产业链...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA区域 -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>准备好提升工作效率了吗？</h2>
+            <p>立即体验KimiAgent+，让AI成为您的智能工作伙伴</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-lg">免费开始使用</button>
+                <button class="btn btn-ghost btn-lg">查看定价方案</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">K</div>
+                        <span>KimiAgent+</span>
+                    </div>
+                    <p>让AI成为您的智能工作伙伴</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>产品</h4>
+                        <a href="features.html">功能介绍</a>
+                        <a href="#">定价方案</a>
+                        <a href="#">更新日志</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>资源</h4>
+                        <a href="#">使用文档</a>
+                        <a href="#">API文档</a>
+                        <a href="#">常见问题</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>关于</h4>
+                        <a href="about.html">关于我们</a>
+                        <a href="#">联系我们</a>
+                        <a href="#">加入我们</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 KimiAgent+. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">隐私政策</a>
+                    <a href="#">服务条款</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

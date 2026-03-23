@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KimiAgent+ - 让AI成为您的智能工作伙伴</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">K</div>
+                <span>KimiAgent+</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">首页</a>
+                <a href="features.html">功能演示</a>
+                <a href="about.html">关于我们</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-ghost">登录</button>
+                <button class="btn btn-primary">免费试用</button>
+            </div>
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主输入区域 -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">KimiAgent+</h1>
+            <p class="hero-subtitle">上传文件，开始智能对话</p>
+            
+            <!-- 中央输入框 -->
+            <div class="input-container">
+                <div class="input-box" id="inputBox">
+                    <div class="input-wrapper">
+                        <input type="text" class="main-input" placeholder="输入任何问题，或上传文件开始对话..." id="mainInput">
+                        <div class="input-actions">
+                            <button class="action-btn" id="uploadBtn" title="上传文件">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"></path>
+                                </svg>
+                            </button>
+                            <button class="send-btn" id="sendBtn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <input type="file" id="fileInput" multiple hidden>
+                </div>
+                
+                <!-- 拖拽上传区域 -->
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-zone-content">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <p>拖拽文件到这里，或 <span class="highlight">点击上传</span></p>
+                        <span class="file-types">支持 PDF、Word、Excel、PPT、图片、TXT 等格式</span>
+                    </div>
+                </div>
+
+                <!-- 已上传文件列表 -->
+                <div class="file-list" id="fileList"></div>
+            </div>
+
+            <!-- 示例问题卡片 -->
+            <div class="example-cards">
+                <p class="example-title">试试这样问：</p>
+                <div class="cards-container">
+                    <button class="example-card" data-question="帮我总结这份报告的核心观点">
+                        <span class="card-icon">📄</span>
+                        <span>帮我总结这份报告的核心观点</span>
+                    </button>
+                    <button class="example-card" data-question="分析这个表格的数据趋势">
+                        <span class="card-icon">📊</span>
+                        <span>分析这个表格的数据趋势</span>
+                    </button>
+                    <button class="example-card" data-question="基于这些数据生成PPT大纲">
+                        <span class="card-icon">📊</span>
+                        <span>基于这些数据生成PPT大纲</span>
+                    </button>
+                    <button class="example-card" data-question="帮我检查这段代码的问题">
+                        <span class="card-icon">💻</span>
+                        <span>帮我检查这段代码的问题</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 滚动提示 -->
+        <div class="scroll-indicator">
+            <span>探索更多功能</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- 功能展示区 -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <h2 class="section-title">六大智能Agent，满足您的一切需求</h2>
+            <p class="section-subtitle">每个Agent都经过专业训练，为您的特定场景提供最优解决方案</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon document">📄</div>
+                    <h3>文档处理Agent</h3>
+                    <p>智能摘要、内容提取、格式转换，让文档处理更高效</p>
+                    <ul class="feature-list">
+                        <li>多格式文档解析</li>
+                        <li>关键信息提取</li>
+                        <li>智能摘要生成</li>
+                    </ul>
+                    <a href="features.html#document" class="feature-link">了解更多 →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon data">📊</div>
+                    <h3>数据分析Agent</h3>
+                    <p>数据清洗、统计分析、可视化，洞察数据价值</p>
+                    <ul class="feature-list">
+                        <li>多源数据整合</li>
+                        <li>智能图表生成</li>
+                        <li>趋势预测分析</li>
+                    </ul>
+                    <a href="features.html#data" class="feature-link">了解更多 →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon ppt">📊</div>
+                    <h3>PPT生成Agent</h3>
+                    <p>智能排版、自动配图、专业设计，演示文稿一键生成</p>
+                    <ul class="feature-list">
+                        <li>智能模板匹配</li>
+                        <li>自动排版优化</li>
+                        <li>一键导出PPT</li>
+                    </ul>
+                    <a href="features.html#ppt" class="feature-link">了解更多 →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon website">🌐</div>
+                    <h3>网站分析Agent</h3>
+                    <p>竞品分析、内容抓取、SEO优化，洞察网络数据</p>
+                    <ul class="feature-list">
+                        <li>网页内容提取</li>
+                        <li>竞品对比分析</li>
+                        <li>SEO建议生成</li>
+                    </ul>
+                    <a href="features.html" class="feature-link">了解更多 →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon research">🔬</div>
+                    <h3>深度研究Agent</h3>
+                    <p>信息检索、多源分析、综合报告，学术研究好帮手</p>
+                    <ul class="feature-list">
+                        <li>多源信息检索</li>
+                        <li>文献综述生成</li>
+                        <li>研究框架构建</li>
+                    </ul>
+                    <a href="features.html#research" class="feature-link">了解更多 →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon code">💻</div>
+                    <h3>代码助手Agent</h3>
+                    <p>代码生成、Bug修复、代码解释，开发效率倍增</p>
+                    <ul class="feature-list">
+                        <li>多语言代码生成</li>
+                        <li>智能Bug诊断</li>
+                        <li>代码优化建议</li>
+                    </ul>
+                    <a href="features.html" class="feature-link">了解更多 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 使用流程 -->
+    <section class="workflow-section">
+        <div class="container">
+            <h2 class="section-title">三步开启智能工作</h2>
+            <div class="workflow-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>上传文件</h3>
+                    <p>支持多种格式，拖拽即可上传</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>输入需求</h3>
+                    <p>用自然语言描述您的需求</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>获取结果</h3>
+                    <p>智能Agent为您生成专业结果</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">K</div>
+                        <span>KimiAgent+</span>
+                    </div>
+                    <p>让AI成为您的智能工作伙伴</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>产品</h4>
+                        <a href="features.html">功能介绍</a>
+                        <a href="#">定价方案</a>
+                        <a href="#">更新日志</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>资源</h4>
+                        <a href="#">使用文档</a>
+                        <a href="#">API文档</a>
+                        <a href="#">常见问题</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>关于</h4>
+                        <a href="about.html">关于我们</a>
+                        <a href="#">联系我们</a>
+                        <a href="#">加入我们</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 KimiAgent+. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">隐私政策</a>
+                    <a href="#">服务条款</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
